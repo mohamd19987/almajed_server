@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mohamd19987.github.io/almajed_server/sitemap.xml
